@@ -1,4 +1,4 @@
-import newmain
+import main2
 import random
 
 def start():
@@ -24,7 +24,7 @@ def start():
         while exit_volka not in ["y","n"]:
             exit_volka=input("answer based on the questions:")
         if exit_volka=="n":
-            newmain.menu()
+            main2.menu()
         elif exit_volka=="y":
             continue   
 if __name__=="__main__":

@@ -24,4 +24,10 @@ def list_motor():
     show_list=cursor.fetchall()
     return show_list
         
-       
+def sistem_input_member(nama_member,no_hp,no_ktp,alamat):
+    cursor=db.cursor()
+    cursor.execute("INSERT INTO tbl_member (nama_member,no_hp,no_ktp,alamat) VALUES(%s,%s,%s,%s)",(nama_member,no_hp,no_ktp,alamat))
+    db.commit()
+    
+    
+    

@@ -34,7 +34,14 @@ def input_daftar_motor():
         print(f"ID:{id_motor:<2} | Merek motor: {merek:<8} | Plat: {plat_nomor:<10} | Harga: Rp {harga_per_hari:<8,} | Status: {status}")
     print("-" * 80)
             
-
+def input_member():
+    nama_member=input("Nama member:")
+    no_hp=int(input(  "Nomor HP   :"))  
+    no_ktp=int(input( "Nomor KTP  :"))
+    alamat=input(     "Alamat     :")
+    dbRentalMotor.sistem_input_member(nama_member,no_hp,no_ktp,alamat)
+    
+    
 length=library1.welcome_message_rental_motor()
 while True:
     library1.menu_rental_motor(length)
@@ -50,3 +57,5 @@ while True:
         pass
     elif option==5:
         library1.exit_program()
+    elif option==6:
+        pass
