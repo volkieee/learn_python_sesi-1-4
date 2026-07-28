@@ -27,7 +27,7 @@ def input_daftar_motor():
 # Cetak setiap baris motor (sama persis gaya penulisan kode film kamu)
     for data in data_motor:
         id_motor=data[0]
-        merek = data[1]
+        merek = data[1] 
         plat_nomor = data[2]
         harga_per_hari = data[3]
         status = data[4]
@@ -57,5 +57,4 @@ while True:
         pass
     elif option==5:
         library1.exit_program()
-    elif option==6:
-        pass
+    
