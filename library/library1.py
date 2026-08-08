@@ -97,6 +97,7 @@ def menu_rental_motor(width):
     print("4.Lihat Riwayat Sewa")
     print("5.Keluar Aplikasi")
     print(style)  
+    
 def list_rental_motor():
     text="Daftar Motor"
     width=len(text)+70
