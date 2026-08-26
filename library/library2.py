@@ -18,6 +18,15 @@ def exit_menu():
     print("1..")
     print("program dihentikan")
     exit()
+    
+def tes_exit_menu():
+    text="HELLO WELCOME TO MY STORE"
+    width=len(text)+10
+    style="*"*width
+    print(style)
+    print(text.center(width))
+    print(style)
+    
 if __name__=="__main__":
     welcome_message()  
     exit_menu()  
